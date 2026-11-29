@@ -17,4 +17,4 @@ archivos de **tu copia legítima** comprada en Steam.
 g++ -std=c++17 -O2 src/vpk_tool.cpp -o vpk_tool
 
 ## Licencia
-GPL-3.0. Cualquier APK que no salga de este repositorio no es oficial.
+MIT. Cualquier APK que no salga de este repositorio no es oficial.
